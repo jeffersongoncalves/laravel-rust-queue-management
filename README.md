@@ -2,6 +2,10 @@
 
 # Laravel Rust Queue Management
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-queue-management?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-queue-management/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-queue-management/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-queue-management/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-queue-management?style=flat-square)](LICENSE.md)
+
 Inspect and manage [Laravel for Rust](https://laravel.com/rust) queues from code, the service behind a queue admin screen: pending jobs, failed jobs and job batches, with retry, forget, flush and delete. The framework's `queue:failed`, `queue:retry`, `queue:forget` and `queue:flush` commands cover the terminal; this crate gives the same operations as functions.
 
 Rust port of [jeffersongoncalves/laravel-queue-management](https://github.com/jeffersongoncalves/laravel-queue-management).
