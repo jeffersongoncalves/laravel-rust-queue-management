@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-queue-management"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Inspect and manage Laravel for Rust queues from code: pending, failed and batched jobs; retry, forget, flush, delete"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-queue-management"
+keywords = ["laravel", "queue", "jobs", "failed-jobs", "dashboard"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
