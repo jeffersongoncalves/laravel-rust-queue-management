@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-queue-management"
+name = "jeffersongoncalves-laravel-rust-queue-management"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Inspect and manage Laravel for Rust queues from code: pending, fa
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-queue-management"
 keywords = ["laravel", "queue", "jobs", "failed-jobs", "dashboard"]
+
+[lib]
+name = "laravel_rust_queue_management"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
