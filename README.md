@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-queue-management](https://github.com/je
 
 ```toml
 [dependencies]
-laravel-rust-queue-management = { git = "https://github.com/jeffersongoncalves/laravel-rust-queue-management" }
+laravel-rust-queue-management = "0.1"
 ```
 
 No provider to register. It reads the framework's own queue settings (`config.queue`): the `database` connections' `jobs` table, the failed jobs table and the batches table, the ones `laravel::queue::tables!()` creates. This crate adds no migration.
