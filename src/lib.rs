@@ -5,11 +5,11 @@
 //! `config.queue` (the `jobs`, `failed_jobs` and `job_batches` tables of `laravel::queue::tables!()`).
 
 use laravel::config::queue::{ConnectionConfig, DatabaseQueue, FailedJobs};
-use laravel::db::{self, AnyConnection, Builder, col, values};
+use laravel::db::{self, Builder, Connection, col, values};
 use laravel::time::Timestamp;
 use serde_json::Value;
 
-fn connection(name: Option<&str>) -> laravel::Result<AnyConnection> {
+fn connection(name: Option<&str>) -> laravel::Result<Connection> {
     match name {
         Some(name) => db::connection(name),
         None => db::default_connection(),
